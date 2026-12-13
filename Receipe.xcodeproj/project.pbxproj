@@ -16,6 +16,8 @@
 		AA0000000000000000000036 /* AddRecipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000026 /* AddRecipeView.swift */; };
 		AA0000000000000000000037 /* AddRecipeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000027 /* AddRecipeViewModel.swift */; };
 		AA0000000000000000000038 /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000028 /* RecipeDetailView.swift */; };
+		AA0000000000000000000039 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000029 /* SyncService.swift */; };
+		AA000000000000000000003A /* SyncSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000002A /* SyncSettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -30,6 +32,8 @@
 		AA0000000000000000000026 /* AddRecipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AddRecipeView.swift; path = Receipe/Features/Kitchen/AddRecipeView.swift; sourceTree = "<group>"; };
 		AA0000000000000000000027 /* AddRecipeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AddRecipeViewModel.swift; path = Receipe/Features/Kitchen/AddRecipeViewModel.swift; sourceTree = "<group>"; };
 		AA0000000000000000000028 /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RecipeDetailView.swift; path = Receipe/Features/Kitchen/RecipeDetailView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000029 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SyncService.swift; path = Receipe/Sync/SyncService.swift; sourceTree = "<group>"; };
+		AA000000000000000000002A /* SyncSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SyncSettingsView.swift; path = Receipe/Features/Kitchen/SyncSettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +70,7 @@
 				AA0000000000000000000007 /* ContentView.swift */,
 				AA0000000000000000000020 /* Models */,
 				AA0000000000000000000021 /* Features */,
+				AA000000000000000000002B /* Sync */,
 				AA0000000000000000000009 /* Info.plist */,
 				AA0000000000000000000008 /* Assets.xcassets */,
 			);
@@ -96,8 +101,17 @@
 				AA0000000000000000000026 /* AddRecipeView.swift */,
 				AA0000000000000000000027 /* AddRecipeViewModel.swift */,
 				AA0000000000000000000028 /* RecipeDetailView.swift */,
+				AA000000000000000000002A /* SyncSettingsView.swift */,
 			);
 			name = Kitchen;
+			sourceTree = "<group>";
+		};
+		AA000000000000000000002B /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000029 /* SyncService.swift */,
+			);
+			name = Sync;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -176,6 +190,8 @@
 				AA0000000000000000000036 /* AddRecipeView.swift in Sources */,
 				AA0000000000000000000037 /* AddRecipeViewModel.swift in Sources */,
 				AA0000000000000000000038 /* RecipeDetailView.swift in Sources */,
+				AA0000000000000000000039 /* SyncService.swift in Sources */,
+				AA000000000000000000003A /* SyncSettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -242,7 +258,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Receipe/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
@@ -265,7 +281,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Receipe/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;

@@ -29,3 +29,15 @@ __pycache__/
 
 # Agent state
 .email-agent/
+
+# Node / sync server
+node_modules/
+server/data/
+server/.env
+
+# Android
+android/.gradle/
+android/local.properties
+android/.idea/
+android/**/build/
+*.iml

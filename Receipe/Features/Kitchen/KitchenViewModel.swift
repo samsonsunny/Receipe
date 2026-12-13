@@ -5,7 +5,10 @@ import SwiftData
 final class KitchenViewModel {
     func delete(at offsets: IndexSet, from recipes: [Recipe], in context: ModelContext) {
         for index in offsets {
-            context.delete(recipes[index])
+            let recipe = recipes[index]
+            recipe.deleted = true
+            recipe.updatedAt = .now
+            recipe.pending = true
         }
 
         do {

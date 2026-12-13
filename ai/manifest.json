@@ -6,11 +6,15 @@
   "entryPoint": "AGENTS.md",
   "index": "ai/manifest.json",
   "commands": {
-    "build": "xcodebuild -project Receipe.xcodeproj -scheme Receipe -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build"
+    "build": "xcodebuild -project Receipe.xcodeproj -scheme Receipe -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build",
+    "serverTest": "node --test",
+    "serverRun": "node src/index.js"
   },
   "sourceAreas": {
     "live": [
-      "Receipe"
+      "Receipe",
+      "android",
+      "server"
     ]
   },
   "keyFiles": {

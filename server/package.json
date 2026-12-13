@@ -1,0 +1,14 @@
+{
+  "name": "receipe-sync-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LAN sync backend for the Receipe iOS and Android apps.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}

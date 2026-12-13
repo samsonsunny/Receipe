@@ -3,10 +3,17 @@ import SwiftData
 
 struct KitchenView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query(sort: \Recipe.createdAt, order: .reverse) private var recipes: [Recipe]
+    @Environment(\.scenePhase) private var scenePhase
+    @Query(
+        filter: #Predicate<Recipe> { $0.deleted == false },
+        sort: \Recipe.createdAt,
+        order: .reverse
+    ) private var recipes: [Recipe]
 
     @State private var viewModel = KitchenViewModel()
+    @State private var syncService = SyncService()
     @State private var isAddingRecipe = false
+    @State private var isShowingSettings = false
 
     var body: some View {
         NavigationStack {
@@ -33,12 +40,23 @@ struct KitchenView: View {
                         }
                         .onDelete { offsets in
                             viewModel.delete(at: offsets, from: recipes, in: modelContext)
+                            Task { await syncService.sync(context: modelContext) }
                         }
+                    }
+                    .refreshable {
+                        await syncService.sync(context: modelContext)
                     }
                 }
             }
             .navigationTitle("My Kitchen")
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button {
+                        isShowingSettings = true
+                    } label: {
+                        Label("Sync Settings", systemImage: "gear")
+                    }
+                }
                 ToolbarItem(placement: .primaryAction) {
                     Button {
                         isAddingRecipe = true
@@ -49,6 +67,27 @@ struct KitchenView: View {
             }
             .sheet(isPresented: $isAddingRecipe) {
                 AddRecipeView()
+            }
+            .sheet(isPresented: $isShowingSettings) {
+                SyncSettingsView(syncService: syncService)
+            }
+            .task {
+                await syncService.sync(context: modelContext)
+            }
+            .onChange(of: scenePhase) { _, phase in
+                if phase == .active {
+                    Task { await syncService.sync(context: modelContext) }
+                }
+            }
+            .onChange(of: isAddingRecipe) { _, presenting in
+                if !presenting {
+                    Task { await syncService.sync(context: modelContext) }
+                }
+            }
+            .onChange(of: isShowingSettings) { _, showing in
+                if !showing {
+                    Task { await syncService.sync(context: modelContext) }
+                }
             }
         }
     }
