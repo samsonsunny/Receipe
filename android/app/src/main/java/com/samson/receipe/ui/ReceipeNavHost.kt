@@ -8,11 +8,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.samson.receipe.AppContainer
 import com.samson.receipe.ui.add.AddRecipeScreen
-import com.samson.receipe.ui.add.addRecipeViewModel
 import com.samson.receipe.ui.detail.RecipeDetailScreen
-import com.samson.receipe.ui.detail.recipeDetailViewModel
 import com.samson.receipe.ui.kitchen.KitchenScreen
-import com.samson.receipe.ui.kitchen.kitchenViewModel
 
 @Composable
 fun ReceipeNavHost(container: AppContainer) {

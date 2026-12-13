@@ -21,7 +21,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AA0000000000000000000005 /* Receipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Receipe.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000005 /* Receipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Receipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA0000000000000000000006 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = App.swift; path = Receipe/App.swift; sourceTree = "<group>"; };
 		AA0000000000000000000007 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = Receipe/ContentView.swift; sourceTree = "<group>"; };
 		AA0000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Receipe/Assets.xcassets; sourceTree = "<group>"; };
@@ -144,6 +144,7 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					AA0000000000000000000010 = {
+						DevelopmentTeam = 63W4NX9ZR9;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -259,6 +260,7 @@
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 63W4NX9ZR9;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Receipe/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
@@ -266,7 +268,7 @@
 				MARKETING_VERSION = 26.12.13;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.receipe;
 				PRODUCT_MODULE_NAME = Receipe;
-				PRODUCT_NAME = "Receipe";
+				PRODUCT_NAME = Receipe;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -282,6 +284,7 @@
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 63W4NX9ZR9;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Receipe/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
@@ -289,7 +292,7 @@
 				MARKETING_VERSION = 26.12.13;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.receipe;
 				PRODUCT_MODULE_NAME = Receipe;
-				PRODUCT_NAME = "Receipe";
+				PRODUCT_NAME = Receipe;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
