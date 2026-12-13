@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "project": "Receipe",
+  "customerName": "Receipe",
+  "displayName": "Receipe",
+  "entryPoint": "AGENTS.md",
+  "index": "ai/manifest.json",
+  "commands": {
+    "build": "xcodebuild -project Receipe.xcodeproj -scheme Receipe -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build"
+  },
+  "sourceAreas": {
+    "live": [
+      "Receipe"
+    ]
+  },
+  "keyFiles": {
+    "appEntry": "Receipe/App.swift",
+    "rootView": "Receipe/ContentView.swift",
+    "infoPlist": "Receipe/Info.plist"
+  },
+  "doNotCommit": [
+    "build/",
+    "DerivedData/",
+    ".derivedData/",
+    ".email-agent/",
+    ".env",
+    ".DS_Store",
+    "*.xcuserdata"
+  ],
+  "createdAt": "2026-12-13"
+}
