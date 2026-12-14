@@ -265,7 +265,7 @@
 				INFOPLIST_FILE = Receipe/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 26.12.13;
+				MARKETING_VERSION = 26.12.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.receipe;
 				PRODUCT_MODULE_NAME = Receipe;
 				PRODUCT_NAME = Receipe;
@@ -289,7 +289,7 @@
 				INFOPLIST_FILE = Receipe/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 26.12.13;
+				MARKETING_VERSION = 26.12.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.receipe;
 				PRODUCT_MODULE_NAME = Receipe;
 				PRODUCT_NAME = Receipe;
